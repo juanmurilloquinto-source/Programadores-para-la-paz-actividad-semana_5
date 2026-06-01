@@ -1,0 +1,8 @@
+http://localhost:3000/
+Respuesta: "Servidor activo". Muestra el mensaje principal del servidor.
+
+http://localhost:3000/saludo  
+Respuesta: "Hola desde la semana 5". Responde con un saludo fijo.
+
+http://localhost:3000/mensaje/juan
+Respuesta: "Hola juan, este es tu mensaje". Usa el parámetro :nombre para personalizar la respuesta.

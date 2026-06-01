@@ -1,0 +1,14 @@
+Las APIs pueden ayudar a que las comunidades compartan información de forma organizada 
+porque establecen reglas claras para enviar y recibir datos. 
+
+Con una API, cada reporte o alerta entra con el mismo formato, evitando confusiones. 
+Por ejemplo, la ruta POST /reporte que creamos recibe siempre un "mensaje" y devuelve un "estado". 
+
+Esto permite que vecinos, líderes o autoridades usen la misma aplicación para reportar 
+problemas como calles dañadas, cortes de luz o basura. 
+
+Toda la información queda centralizada en el servidor y se puede consultar después con rutas GET. 
+
+Así se evita el caos de mensajes por WhatsApp o redes sociales donde se pierde la información. 
+
+En resumen, las APIs ordenan la comunicación y hacen que las alertas comunitarias sean más rápidas y útiles.
